@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-credBg: #0a0a0a;
+  --color-credGray: #111111;
+  --color-credTextMuted: #b3b3b3;
+  --color-neoNeon: #4ade80;
+  --letter-spacing-premium: 0.2em;
+}
+
+body {
+  background-color: #0a0a0a !important;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
